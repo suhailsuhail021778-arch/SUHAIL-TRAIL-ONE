@@ -1,0 +1,283 @@
+<title>Suhail — Video Editor</title>
+<meta name="description" content="Suhail is a video editor in Cheruthuruthy, creating wedding reels, wedding highlight films and corporate videos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&family=Jersey+10&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<style>
+@font-face{font-family:'Jersey M54';src:url(data:font/ttf;base64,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/t39gAYjAAAAAQBGAAADxQYjABEAACUHIScRNyEXFSE1IREhESMRIQPFvP32ubwCB7z+3v7GATrGAeikpKQE2qWl9nn8IQFeASMAAAABAEYAAAPTBiMACwAAKQERIREhESERIREhA9P+3v63/t4BIgFJASICgP2ABiP9gAKAAAAAAQBGAAABaQYjAAMAACkBESEBaf7dASMGIwAAAAEARgAAA5IGIwAJAAAlByEnNSEVIREhA5K7/im6ASIBCAEipKSk/X8FAQAAAQBGAAAD4wYjAAoAAAkCIQERIREhEQED4/58AYT+vf7I/t4BIgE4BiP87vzvAoD9gAYj/YACgAABAEYAAAMVBiMABQAAKQERIREhAxX9MQEjAawGI/r/AAEARgAABIQGIwALAAApARELAREhESEbASEEhP7d/fz+3gEi/P0BIwN1/eQCHPyLBiP95AIcAAAAAQBGAAAD3AYjAAoAACEBESERIQERIREXAqT+w/7fATcBPgEgAQM3/MkGI/zIAzj53wIAAAIARgAAA9YGIwAHAAsAACUHIScRNyEXAREhEQPWu/3kubkCHLv+3f61pKSkBNqlpfukA9/8IQAAAgBGAAADsQYjAAcACwAAAQchESERIRcBESERA7G8/nP+3gKvvP7e/tkCvKf96wYjpv26Acr+NgACAEb/wAPWBiMAAwAOAAABESEREycjJxE3IRcRBxcCs/61ozXYuLoCG7u1OAEiA9/8If6eQKQE2qWl+yefRgAAAgBGAAAD7QYjAAoADgAAKQEDIxEhESEXEQcBIREhA+3+yfdW/t0CubnG/ncBLf7TAoD9gAYjpf2/uQEfAV8AAAEARgAAA68GIwAVAAAlByEnNSEVIREhJxE3IRcVITUhESEXA6+5/gu7ASIBJf50u7sB9bn+3v7bAY65pKSk/X8BXqUCWaWk9Hb+oqUAAAAAAQBGAAADqQYjAAcAAAEhESERIREhA6n+4P7d/uADYwUB+v8FAQEiAAEARgAAA88GIwAJAAAlByEnESERIREhA8++/e+6ASIBRQEipaWkBX/6/wUBAAAAAAEARgAABC0GIwAKAAABGgETIQEhASEaAQI6QUs+ASn+ov7W/qEBKj1LApkBIwFUARP53QYj/uz+rQAAAAEARgAABbQGIwAMAAAJASELASEBIRsBMxsBBbT++f7YiIn+2P76ASl3n/CedwYj+d0Cp/1ZBiP83QMj/NwDJAABAEYAAAQyBiMACwAAKQELASEJASEbASEBBDL+xLq7/sUBWP66ATupqQE8/rkBtf5LAygC+/52AYr9BQABAEYAAAQtBiMACAAAAREhEQEhGwEhAsj+2v6kASrGwwE0AkP9vQJFA979twJJAAABAEYAAAOJBiMACQAAKQE1ASERIRUBIQOJ/L0B0v5WAxj+OgHJgwR/ASGe+50AAAACAEYAAARSBiMABwAKAAAhAyEDIQEhCQELAQMqRv7QRv7YAToBmAE6/lheXgFe/qIGI/ndAoAB1v4qAAADAEYAAAO1BiMAAwAHABAAAAEhESERIREhAQchESEXEQcXAWgBKv7WASr+1gJNuv1LArW6cHADowFe/CEBXv4kpAYjpf4diIsAAAAAAQBGAAADwgYjAA8AACUHIScRNyEXFSE1IREhNSEDwr79+7m5AgW+/t7+yAE4ASKkpKQE2qWm8nb8IX8AAgBGAAADzAYjAAUACQAAARcRByERAREhEQMQvLz9NgJk/r8GI6b7KKUGI/r/A9/8IQAAAAEARgAAAzsGIwALAAApAREhESERIREhESEDO/0LAu/+MwGN/nMB0wYj/t7+ov7d/qIAAAABAEYAAAM1BiMACQAAASERIREhESERIQM1/jQBjP50/t0C7wUB/qL+3f2ABiMAAAABAEYAAAPFBiMAEQAAJQchJxE3IRcVITUhESERIxEhA8W8/fa5vAIHvP7e/sYBOsYB6KSkpATapaX2efwhAV4BIwAAAAEARgAAA9MGIwALAAApAREhESERIREhESED0/7e/rf+3gEiAUkBIgKA/YAGI/2AAoAAAAABAEYAAAFpBiMAAwAAKQERIQFp/t0BIwYjAAAAAQBGAAADkgYjAAkAACUHISc1IRUhESEDkrv+KboBIgEIASKkpKT9fwUBAAABAEYAAAPjBiMACgAACQIhAREhESERAQPj/nwBhP69/sj+3gEiATgGI/zu/O8CgP2ABiP9gAKAAAEARgAAAxUGIwAFAAApAREhESEDFf0xASMBrAYj+v8AAQBGAAAEhAYjAAsAACkBEQsBESERIRsBIQSE/t39/P7eASL8/QEjA3X95AIc/IsGI/3kAhwAAAABAEYAAAPcBiMACgAAIQERIREhAREhERcCpP7D/t8BNwE+ASABAzf8yQYj/MgDOPnfAgAAAgBGAAAD1gYjAAcACwAAJQchJxE3IRcBESERA9a7/eS5uQIcu/7d/rWkpKQE2qWl+6QD3/whAAACAEYAAAOxBiMABwALAAABByERIREhFwERIREDsbz+c/7eAq+8/t7+2QK8p/3rBiOm/boByv42AAIARv/AA9YGIwADAA4AAAERIRETJyMnETchFxEHFwKz/rWjNdi4ugIbu7U4ASID3/wh/p5ApATapaX7J59GAAACAEYAAAPtBiMACgAOAAApAQMjESERIRcRBwEhESED7f7J91b+3QK5ucb+dwEt/tMCgP2ABiOl/b+5AR8BXwAAAQBGAAADrwYjABUAACUHISc1IRUhESEnETchFxUhNSERIRcDr7n+C7sBIgEl/nS7uwH1uf7e/tsBjrmkpKT9fwFepQJZpaT0dv6ipQAAAAABAEYAAAOpBiMABwAAASERIREhESEDqf7g/t3+4ANjBQH6/wUBASIAAQBGAAADzwYjAAkAACUHIScRIREhESEDz77977oBIgFFASKlpaQFf/r/BQEAAAAAAQBGAAAELQYjAAoAAAEaARMhASEBIRoBAjpBSz4BKf6i/tb+oQEqPUsCmQEjAVQBE/ndBiP+7P6tAAAAAQBGAAAFtAYjAAwAAAkBIQsBIQEhGwEzGwEFtP75/tiIif7Y/voBKXef8J53BiP53QKn/VkGI/zdAyP83AMkAAEARgAABDIGIwALAAApAQsBIQkBIRsBIQEEMv7Eurv+xQFY/roBO6mpATz+uQG1/ksDKAL7/nYBiv0FAAEARgAABC0GIwAIAAABESERASEbASECyP7a/qQBKsbDATQCQ/29AkUD3v23AkkAAAEARgAAA4kGIwAJAAApATUBIREhFQEhA4n8vQHS/lYDGP46AcmDBH8BIZ77nQAAAAEARgAAA7YGIwAPAAABFSERIREBNSEVITU3IRcRAWkCTfyQAk7+2P7avQH4uwGfff7eAhgCRKV29KSk/mQAAAABAEYAAAOqBiMAEAAAJQchJzUhFSERIREhESEVIRcDqrr+DrgBIgEg/b4DWP3KAYm5pKSk/X8B7wMS/t7NpAAAAAABAAACTgABAGABgAAGAMAAJAAm/90AJAAq/90AJAAt/90AJAAy/90AJAA0/90AJAA2/90AJAA3/u0AJAA4/90AJAA5/u0AJAA6/wEAJAA8/tkAJABG/90AJABK/90AJABN/90AJABS/90AJABU/90AJABW/90AJABX/u0AJABY/90AJABZ/u0AJABa/wEAJABc/tkAJQAk/9gAJgAk/9gAJwAk/9gAKQAk/wsAKQAt/40AKQBN/40AKgAk/9gALQAk/9gALwA3/tQALwA5/tQALwA6/x8ALwA8/okALwBX/tQALwBZ/tQALwBa/x8ALwBc/okAMgAk/9gAMwAk/1gAMwAt/7UAMwBN/7UANAAk/9gANgAk/9gANwAk/u0ANwAt/tQANwBE/u0ANwBN/tQAOAAk/9gAOQAk/u0AOQAt/xUAOQBN/xUAOgAk/vIAOgAt/zgAOgBN/zgAPAAk/tkAPAAt/o4APABN/o4ARAA3/u0ARABX/u0ARQAk/9gARgAk/9gARwAk/9gASQAk/wsASQAt/40ASQBN/40ASgAk/9gATQAk/9gATwA3/tQATwA5/tQATwA6/x8ATwA8/okATwBX/tQATwBZ/tQATwBa/x8ATwBc/okAUgAk/9gAUwAk/1gAUwAt/7UAUwBN/7UAVAAk/9gAVgAk/9gAVwAk/u0AVwAt/tQAVwBE/u0AVwBN/tQAWAAk/9gAWQAk/u0AWQAt/xUAWQBN/xUAWgAk/vIAWgAt/zgAWgBN/zgAXAAk/tkAXAAt/o4AXABN/o4AAAAAACgB5gABAAAAAAAAABYAAAABAAAAAAABAAoAFgABAAAAAAACAAcALQABAAAAAAADABcAFgABAAAAAAAEAAoAFgABAAAAAAAFABoANAABAAAAAAAGAAkATgADAAEEAwACAAwAVwADAAEEBQACABAAZwADAAEEBgACAAwAdwADAAEEBwACABAAgwADAAEECAACABAAkwADAAEECQAAACwAowADAAEECQABABQAzwADAAEECQACAA4A/QADAAEECQADAC4AzwADAAEECQAEABQAzwADAAEECQAFADQBCwADAAEECQAGABIBPwADAAEECQAIAB4BUQADAAEECQAJAB4BbwADAAEECgACAAwAVwADAAEECwACABABjQADAAEEDAACAAwAVwADAAEEDgACAAwBnQADAAEEEAACAA4BrQADAAEEEwACABIBuwADAAEEFAACAAwAVwADAAEEFQACABAAVwADAAEEFgACAAwAVwADAAEEGQACAA4BzQADAAEEGwACABABnQADAAEEHQACAAwAVwADAAEEHwACAAwAVwADAAEEJAACAA4B2wADAAEELQACAA4B6QADAAEICgACAAwAVwADAAEIFgACAAwAVwADAAEMCgACAAwAVwADAAEMDAACAAwAV6kgMjAwOSBNb2hhbW1lZCBSYWhtYW5KZXJzZXkgTTU0OlZlcnNpb24gMS4wMVJlZ3VsYXJWZXJzaW9uIDEuMDEgSnVuZSAyMSwgMjAxMEplcnNleU01NABOAG8AcgBtAGEAbABuAHkAbwBiAHkBDQBlAGoAbgDpAG4AbwByAG0AYQBsAFMAdABhAG4AZABhAHIAZAOaA7EDvQO/A70DuQO6A6wAqQAgADIAMAAwADkAIABNAG8AaABhAG0AbQBlAGQAIABSAGEAaABtAGEAbgBKAGUAcgBzAGUAeQAgAE0ANQA0ADoAVgBlAHIAcwBpAG8AbgAgADEALgAwADEAUgBlAGcAdQBsAGEAcgBWAGUAcgBzAGkAbwBuACAAMQAuADAAMQAgAEoAdQBuAGUAIAAyADEALAAgADIAMAAxADAASgBlAHIAcwBlAHkATQA1ADQATQA1ADQAIAAoAGoAdQBzAHQAbQBlADUANABzACkATQBvAGgAYQBtAG0AZQBkACAAUgBhAGgAbQBhAG4ATgBvAHIAbQBhAGEAbABpAE4AbwByAG0A4QBsAG4AZQBOAG8AcgBtAGEAbABlAFMAdABhAG4AZABhAGEAcgBkBB4EMQRLBEcEPQRLBDkATgBhAHYAYQBkAG4AbwBBAHIAcgB1AG4AdABhAAAAAAIAAAAAAAD/JwCWAAAAAAAAAAAAAAAAAAAAAAAAAAAAYwAAAAEAAgADAAQABQAGAAcACAAJAAoACwAMAA0ADgAPABAAEQASABMAFAAVABYAFwAYABkAGgAbABwAHQAeAB8AIAAhACIAIwAkACUAJgAnACgAKQAqACsALAAtAC4ALwAwADEAMgAzADQANQA2ADcAOAA5ADoAOwA8AD0APgA/AEAAQQBCAEMARABFAEYARwBIAEkASgBLAEwATQBOAE8AUABRAFIAUwBUAFUAVgBXAFgAWQBaAFsAXABdAF4AXwBgAGEBAgAAAAAAAAAB//8AAg==) format('truetype');font-weight:400;font-style:normal;font-display:swap}
+:root{color-scheme:dark;--bg:#0a0a0b;--ink:#f4f1ea;--mid:#8d8b86;--line:rgba(244,241,234,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{font-family:'Inter Tight',system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+#track{height:900vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--bg)}
+.hl{position:absolute;left:0;right:0;font-family:'Jersey M54','Inter Tight',system-ui,sans-serif;font-weight:400;font-size:clamp(56px,10vw,190px);line-height:1;letter-spacing:.02em;white-space:nowrap;text-align:center;will-change:transform}
+#l1{top:calc(50% - .98em - 8px)}
+#l2{top:calc(50% + .03em + 8px)}
+#l1 span,#l2 span{display:inline-block}
+#l1 span{margin-right:15vw}
+#l2 span{margin-left:15vw}
+#cap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:15em;text-align:center;font-size:clamp(9px,.74vw,13px);font-weight:500;line-height:1.3;letter-spacing:.03em;text-transform:uppercase;color:var(--ink)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.top{position:absolute;left:32px;right:32px;top:26px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.top{justify-content:flex-start}.acts{margin-left:auto}
+#pager{display:flex;margin:-26px 0 0 28px;pointer-events:auto}
+#pager span{display:grid;place-items:center;width:44px;height:50px;border:1px solid var(--line);border-top:0;margin-left:-1px;font:400 11px 'IBM Plex Mono',monospace;color:var(--mid)}
+#glow{position:absolute;left:0;right:0;top:0;height:42%;background:linear-gradient(rgba(244,241,234,.1),rgba(244,241,234,0))}
+#cross{position:absolute;left:32px;right:32px;top:37.5%;height:1px;background:var(--line)}
+#cross i{position:absolute;left:50%;top:-.62em;margin-left:-.3em;font:400 13px 'IBM Plex Mono',monospace;color:var(--mid);background:var(--bg);padding:0 .3em;line-height:1.2}
+.logo{display:flex;align-items:center;gap:9px;font-size:19px;font-weight:600;letter-spacing:.09em}
+.logo svg{width:22px;height:18px;fill:var(--ink)}
+.acts{display:flex;align-items:center;gap:7px;pointer-events:auto}
+.acts a{display:flex;align-items:center;gap:9px;height:32px;padding:0 15px;border:1px solid rgba(244,241,234,.55);border-radius:99px;color:var(--ink);text-decoration:none;font-size:12px;font-weight:500;letter-spacing:.06em;transition:background .2s,color .2s}
+.acts a:hover{background:var(--ink);color:var(--bg)}
+.acts a i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.acts a b{display:block;width:13px;height:7px;border-top:1px solid currentColor;border-bottom:1px solid currentColor}
+#hint{position:absolute;left:50%;top:33px;transform:translateX(-50%);font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--ink);padding-bottom:6px;border-bottom:1px solid var(--line)}
+.bot{position:absolute;left:32px;right:32px;bottom:26px;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;font-size:12.5px;line-height:1.35;pointer-events:none}
+.bot p{color:var(--ink);max-width:21em}
+.bot .mid{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em}
+.bot .mid s{text-decoration:none;color:var(--mid);margin:0 .9em}
+.bot .r{justify-self:end;display:flex;gap:12px;align-items:center;font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em}
+.bot .r:after{content:"";width:22px;height:1px;background:var(--ink)}
+#rule{position:absolute;left:3.5vw;right:3.5vw;top:50%;height:1px;background:var(--line);transform-origin:left;transform:scaleX(0)}
+#name{position:absolute;left:0;top:0;padding:6px 11px;background:var(--ink);color:var(--bg);border-radius:99px;font-size:11.5px;font-weight:600;letter-spacing:.04em;pointer-events:none;opacity:0;transition:opacity .16s;white-space:nowrap}
+@media (max-width:760px){
+  .top{left:18px;right:18px;top:18px}.bot{left:18px;right:18px;bottom:18px;grid-template-columns:1fr auto}.bot .mid{display:none}
+  #hint,#pager{display:none}.bot p{max-width:17em;font-size:11px}
+}
+.info{padding:0 32px;max-width:1200px;margin:0 auto}
+.info section{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:96px 0;border-top:1px solid var(--line)}
+.info h2{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mid)}
+.info .big{font-size:clamp(24px,3vw,44px);line-height:1.15;letter-spacing:-.03em}
+.info p{line-height:1.55;overflow-wrap:anywhere}
+.info .sub{margin-top:20px;color:var(--mid);max-width:36em}
+.info ul{list-style:none}
+.info li{padding:22px 0;border-bottom:1px solid var(--line)}
+.info li:first-child{padding-top:0}
+.info h3{font-size:22px;font-weight:500;margin-bottom:6px}
+.info li p{color:var(--mid)}
+.info a{color:var(--ink)}
+@media (max-width:760px){.info{padding:0 18px}.info section{grid-template-columns:1fr;padding:56px 0}}
+.info .me{display:block;width:100%;max-width:360px;aspect-ratio:3/4;object-fit:cover;border-radius:12px;margin-bottom:32px}
+.info section.wall{display:block;padding:0;border:0;width:100vw;position:relative;left:50%;margin-left:-50vw}
+.wall iframe{display:block;width:100%;height:100vh;min-height:560px;border:0;background:#e9e9ec}
+</style>
+<div id="track">
+  <main class="stage" id="stage">
+    <h1 aria-label="See the unseen">
+      <div class="hl" id="l1" aria-hidden="true"><span>SEE THE</span></div>
+      <div class="hl" id="l2" aria-hidden="true"><span>UNSEEN</span></div>
+    </h1>
+    <div id="cap">Video editing for moments and brands.</div>
+    <div id="glow"></div>
+    <div id="cross"><i>+</i></div>
+    <div id="rule"></div>
+    <canvas id="gl"></canvas>
+    <div id="hint">START A PROJECT &nbsp;→</div>
+    <header class="top">
+      <div class="logo"><svg viewBox="0 0 22 18"><path d="M11 0l11 18h-6.200L11 9.600 6.200 18H0z"/></svg>SUHAIL</div>
+      <div id="pager"><span>←</span><span>→</span></div>
+      <nav class="acts"><a href="#contact"><i></i>LET'S TALK</a><a href="#work">MENU<b></b></a></nav>
+    </header>
+    <footer class="bot">
+      <p>Wedding reels, wedding highlight films and corporate video shooting and editing.</p>
+      <div class="mid">WEDDINGS<s>/</s>REELS<s>/</s>CORPORATE<s>/</s>CONTENT</div>
+      <a class="r" href="https://www.instagram.com/_.suhyl" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;pointer-events:auto">INSTAGRAM</a>
+    </footer>
+    <div id="name"></div>
+  </main>
+</div>
+<div class="info">
+  <section id="work" class="wall"><iframe title="Suhail projects" src="projects.html" allow="autoplay; fullscreen" loading="lazy"></iframe></section>
+  <section id="contact"><h2>Contact</h2><div>
+    <p class="big">Let’s work together.</p>
+    <p class="sub">Phone / WhatsApp: <a href="tel:+919037021778">+91 90370 21778</a> · <a href="https://wa.me/919037021778" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p class="sub" style="margin-top:8px">Instagram: <a href="https://www.instagram.com/_.suhyl" target="_blank" rel="noopener">@_.suhyl</a></p>
+  </div></section>
+</div>
+<script type="module">
+import * as THREE from 'three';
+
+const R2 = 'https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/';
+const WORK = [['Wedding Reel','wedding-reel.mp4'],['Corporate Video','corporate-video.mp4'],['Bride to Be','bride-to-be.mp4'],['Wedding Reel','wedding-reel.mp4'],['Corporate Video','corporate-video.mp4'],['Bride to Be','bride-to-be.mp4']];
+const media = [0, 1, 2].map(k => { const v = document.createElement('video'); Object.assign(v, {crossOrigin:'anonymous', muted:true, loop:true, playsInline:true, preload:'auto', src:WORK[k][1]}); v.setAttribute('playsinline', ''); const tex = new THREE.VideoTexture(v); tex.colorSpace = THREE.NoColorSpace; tex.minFilter = THREE.LinearFilter; tex.magFilter = THREE.LinearFilter; tex.generateMipmaps = false; return {v, tex, on:false}; });
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mix = (a, b, t) => a + (b - a) * t;
+const ease = t => t * t * (3 - 2 * t);
+const out = t => 1 - (1 - t) ** 3;
+const span = (p, a, b) => clamp((p - a) / (b - a));
+
+/* ---------- renderer ---------- */
+const canvas = $('gl');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
+renderer.setClearColor(0, 0);
+renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+const scene = new THREE.Scene();
+const FOV = 35, camera = new THREE.PerspectiveCamera(FOV, 1, .1, 100);
+
+/* ---------- ribbon path ---------- */
+let path, PATH_L = 1;
+const SAMPLES = 1200, pathP = [], pathT = [];
+const PH0 = -1.5, PH1 = Math.PI * 2 + 1.35;
+function buildPath() {
+  const pts = [];
+  for (let i = 0; i <= 160; i++) {
+    const t = i / 160, ph = mix(PH0, PH1, t), cs = Math.cos(ph), u = 2 * t - 1;
+    // a shallow arc close to the camera, then long runs far behind it
+    const depth = cs > 0 ? 7.6 + 16.4 * cs ** .9 : 7.6 + 2.2 * cs;
+    const edge = .84 + .5 * span(.14 - t, 0, .14) + .8 * span(t, .84, 1);
+    pts.push(new THREE.Vector3(edge * Math.sin(ph) * depth * .561, .5 * Math.sign(u) * Math.abs(u) ** 1.4 * depth * .63, -depth));
+  }
+  path = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
+  path.arcLengthDivisions = 1500;
+  PATH_L = path.getLength(); pathP.length = pathT.length = 0;
+  for (let i = 0; i <= SAMPLES; i++) { const u = i / SAMPLES; pathP.push(path.getPointAt(u)); pathT.push(path.getTangentAt(u)); }
+}
+const at = (s, op, ot) => {
+  const f = clamp(s / PATH_L) * SAMPLES, i = Math.min(SAMPLES - 1, Math.floor(f)), k = f - i;
+  op.lerpVectors(pathP[i], pathP[i + 1], k); ot.lerpVectors(pathT[i], pathT[i + 1], k).normalize();
+};
+
+/* ---------- cards ---------- */
+const CARD_W = 2.1, CARD_H = 1.32, GAP = .03, STEP = CARD_W + GAP, NX = 28, NY = 3;
+const vs = `varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+const fs = `uniform sampler2D map;uniform vec2 cover;uniform float aspect,ready,radius;varying vec2 vUv;
+void main(){
+  vec2 q=(abs(vUv-.5)-.5)*vec2(aspect,1.)+radius;
+  float d=length(max(q,0.))+min(max(q.x,q.y),0.)-radius;
+  float px=fwidth(d),a=1.-smoothstep(-px,px,d);
+  if(a<.01)discard;
+  vec2 uv=vUv;if(!gl_FrontFacing)uv.x=1.-uv.x;
+  vec3 c=mix(vec3(.075),texture2D(map,(uv-.5)*cover+.5).rgb,ready);
+  float edge=smoothstep(-.012-px,-.012,d);
+  gl_FragColor=vec4(mix(c,vec3(1.),edge*.1),a);
+}`;
+const cards = WORK.map(([title, src], i) => {
+  const m = media[i % 3], v = m.v, tex = m.tex;
+  const geo = new THREE.PlaneGeometry(1, 1, NX, NY);
+  const mat = new THREE.ShaderMaterial({vertexShader:vs, fragmentShader:fs, transparent:true, side:THREE.DoubleSide,
+    uniforms:{map:{value:tex}, cover:{value:new THREE.Vector2(1, 1)}, aspect:{value:CARD_W / CARD_H}, ready:{value:0}, radius:{value:.018}}});
+  const mesh = new THREE.Mesh(geo, mat); mesh.frustumCulled = false; scene.add(mesh);
+  const c = {i, title, v, tex, geo, mat, mesh, rect:null, m};
+  v.addEventListener('loadeddata', () => {
+    const va = v.videoWidth / v.videoHeight, ca = CARD_W / CARD_H;
+    mat.uniforms.cover.value.set(va > ca ? ca / va : 1, va > ca ? 1 : va / ca);
+    mat.uniforms.ready.value = 1;
+  });
+  return c;
+});
+
+/* ---------- layout ---------- */
+const GZ = 8;
+let W = 1, H = 1, asp = 1, cols = 3, rows = 2, tanH = .3153;
+function resize() {
+  W = innerWidth; H = innerHeight; asp = W / H;
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(W, H, false);
+  camera.aspect = asp; camera.fov = asp < 16 / 9 ? Math.atan(.561 / asp) * 360 / Math.PI : FOV; camera.updateProjectionMatrix();
+  tanH = Math.tan(camera.fov * Math.PI / 360);
+  cols = asp < .9 ? 2 : 3; rows = asp < .9 ? 3 : 2;
+  }
+addEventListener('resize', resize); resize(); buildPath();
+function grid(i) {
+  const vh = 2 * GZ * tanH, vw = vh * asp, gw = vw * (cols === 3 ? .74 : .88), gap = gw * .017;
+  const cw = (gw - gap * (cols - 1)) / cols, ch = cw / (CARD_W / CARD_H), gh = ch * rows + gap * 1.6 * (rows - 1);
+  const c = i % cols, r = Math.floor(i / cols);
+  return {x:-gw / 2 + cw / 2 + c * (cw + gap), y:gh / 2 - ch / 2 - r * (ch + gap * 1.6), w:cw, h:ch, vw, vh, c, r};
+}
+
+/* ---------- scroll ---------- */
+let target = 0, p = 0, frozen = false;
+const readScroll = () => { const t = $('track'); target = clamp(scrollY / (t.offsetHeight - innerHeight)); };
+addEventListener('scroll', readScroll, {passive:true}); readScroll();
+
+/* ---------- pose ---------- */
+const op = new THREE.Vector3(), ot = new THREE.Vector3(), up = new THREE.Vector3(), Y = new THREE.Vector3(0, 1, 0), vp = new THREE.Vector3();
+function poseRibbon(c, head) {
+  const pos = c.geo.attributes.position, centre = head - c.i * STEP;
+  for (let iy = 0; iy <= NY; iy++) for (let ix = 0; ix <= NX; ix++) {
+    const k = iy * (NX + 1) + ix, lu = ix / NX - .5, lv = .5 - iy / NY;
+    at(centre + lu * CARD_W, op, ot);
+    // keep the sheet upright, leaning a little into the turn
+        up.copy(Y).addScaledVector(ot, -Y.dot(ot)).normalize();
+    vp.copy(op).addScaledVector(up, lv * CARD_H);
+    pos.setXYZ(k, vp.x, vp.y, vp.z);
+  }
+  pos.needsUpdate = true;
+}
+function poseGrid(c, q) {
+  const g = grid(c.i), pos = c.geo.attributes.position;
+  const dx = (g.c - (cols - 1) / 2) * 1.2 + (cols === 3 && g.c === 1 ? 0 : 0), dy = g.r < rows / 2 ? 1 : -1;
+  const ox = dx * g.vw * .62 * (1 - q), oy = dy * g.vh * (g.c === 1 ? .95 : .34) * (1 - q), tilt = (1 - q) * .22 * (g.c - 1 || .5) * dy;
+  const cs = Math.cos(tilt), sn = Math.sin(tilt);
+  for (let iy = 0; iy <= NY; iy++) for (let ix = 0; ix <= NX; ix++) {
+    const k = iy * (NX + 1) + ix, x = (ix / NX - .5) * g.w, y = (.5 - iy / NY) * g.h;
+    pos.setXYZ(k, g.x + ox + x * cs - y * sn, g.y + oy + x * sn + y * cs, -GZ - (1 - q) * .6 * Math.sin(ix / NX * Math.PI));
+  }
+  pos.needsUpdate = true;
+  c.rect = g;
+}
+
+const RIB_A = .14, RIB_B = .63;
+function setVideos(fn) { cards.forEach(c => fn(c)); }
+function render() {
+  const pp = p;
+  // headline runs right across the page in opposite directions
+  const rise = 1 - out(span(pp, 0, .12));
+  const run = mix(-50, 76, span(pp, 0, .58));
+  $('l1').style.transform = `translate3d(${run}vw,${rise * 34}vh,0)`;
+  $('l2').style.transform = `translate3d(${-run}vw,${rise * 34}vh,0)`;
+  const capA = 1 - span(pp, .52, .57);
+  $('cap').style.opacity = capA; $('cap').style.transform = `translate(-50%,calc(-50% + ${rise * 34}vh))`;
+  const intro = 1 - span(pp, 0, .05);
+  for (const id of ['hint', 'pager', 'cross', 'glow']) $(id).style.opacity = intro;
+  $('rule').style.transform = `scaleX(${ease(span(pp, .72, .86))})`;
+  $('rule').style.top = '50%';
+  // ribbon, then the grid
+  const pr = span(pp, RIB_A, RIB_B), head = mix(0, PATH_L + cards.length * STEP, pr);
+  for (const c of cards) {
+    const s = head - c.i * STEP, end = PATH_L - CARD_W;
+    if (s < end) {
+      c.mesh.visible = s > CARD_W; c.rect = null;
+      if (c.mesh.visible) poseRibbon(c, head);
+    } else if (c.i < cols * rows) {
+      // each card flies to its slot the moment it leaves the rail
+      const st = mix(RIB_A, RIB_B, (end + c.i * STEP) / (PATH_L + cards.length * STEP)), q = out(span(pp, st, st + .13));
+      c.mesh.visible = q > .001;
+      if (c.mesh.visible) poseGrid(c, q);
+    } else { c.mesh.visible = false; c.rect = null; }
+  }
+  renderer.render(scene, camera);
+}
+
+/* ---------- hover ---------- */
+const nameEl = $('name');
+$('stage').addEventListener('pointermove', e => {
+  let hit = null;
+  if (p > .86) {
+    const nx = (e.clientX / W - .5), ny = (.5 - e.clientY / H);
+    for (const c of cards) { const g = c.rect; if (!g) continue; const x = nx * g.vw, y = ny * g.vh; if (Math.abs(x - g.x) < g.w / 2 && Math.abs(y - g.y) < g.h / 2) hit = c; }
+  }
+  nameEl.style.opacity = hit ? 1 : 0;
+  if (hit) { nameEl.textContent = hit.title; nameEl.style.transform = `translate(${e.clientX + 14}px,${e.clientY + 16}px)`; }
+});
+
+/* ---------- loop ---------- */
+function loop() {
+  if (!frozen) {
+    p += (target - p) * .09;
+    if (Math.abs(target - p) < .00005) p = target;
+    for (const m of media) m.on = false;
+    for (const c of cards) if (c.mesh.visible) c.m.on = true;
+    for (const m of media) {
+      if (m.on && m.v.paused) m.v.play().catch(() => {});
+      else if (!m.on && !m.v.paused) m.v.pause();
+    }
+    render();
+  }
+  requestAnimationFrame(loop);
+}
+loop();
+</script>
